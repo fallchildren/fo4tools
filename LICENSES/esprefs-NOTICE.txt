@@ -1,0 +1,8 @@
+esprefs.py and fo4_condition_params.json are licensed under MPL-2.0.
+Copyright (c) 2026 fallchildren; adapted binary layout and conditional-FormID
+rules/data from the xEdit contributors, Core/wbDefinitionsFO4.pas.
+Reference revision: cda2ce664ebcdeb86b7e0586ae394e020d9b0c21
+Source: https://github.com/TES5Edit/TES5Edit
+The upstream source is available under the Mozilla Public License, v. 2.0.
+The complete license is included in MPL-2.0.txt. No GUI code is included.
+This notice applies to these new files, not retroactively to other modules.

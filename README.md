@@ -273,6 +273,25 @@ uncompressed records re-render byte-identically, 56,399 compressed ones
 decompress to identical payloads). `python3 -m fo4tools.test_objecttemplate`
 likewise round-trips all 2,430 `OBTS` records.
 
+### Appending masters and relocating references (library)
+
+`fo4tools.esprefs.add_masters(tree, names)` appends masters without reordering
+existing dependencies or compacting local FormIDs. `remap_formids(tree, indices)`
+relocates file-relative indices in record headers, FormID-bearing group labels,
+and selected typed fields, including OMOD/OBTS, CTDA and VMAD properties/aliases.
+Edits are prepared before mutation; unsupported families/layouts fail first.
+
+This is **bounded schema support, not a general xEdit replacement**. Audit a
+new input's field coverage before applying it. Strings, floating-point values,
+condition aliases, counts and opaque data must never be treated as FormIDs just
+because their bytes resemble an existing ID. Tests include such collisions.
+The NCR consumer independently audits its 390 encoded self references and
+checks that an inverse relocation restores every original record exactly.
+
+Run `python3 -m unittest fo4tools.test_esprefs` for synthetic tests requiring no
+game files. The new module and condition-function data adapt xEdit's MPL-2.0
+layout rules; see `LICENSES/esprefs-NOTICE.txt` and `LICENSES/MPL-2.0.txt`.
+
 ### order — load order
 
 **`fo4tools order audit [--plugins FILE] [--data DIR]`**

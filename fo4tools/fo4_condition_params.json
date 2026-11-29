@@ -1,0 +1,1918 @@
+{
+  "0": [
+    "ptNone",
+    "ptNone"
+  ],
+  "1": [
+    "ptReference",
+    "ptNone"
+  ],
+  "5": [
+    "ptNone",
+    "ptNone"
+  ],
+  "6": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "8": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "10": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "11": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "12": [
+    "ptNone",
+    "ptNone"
+  ],
+  "14": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "18": [
+    "ptNone",
+    "ptNone"
+  ],
+  "24": [
+    "ptNone",
+    "ptNone"
+  ],
+  "25": [
+    "ptNone",
+    "ptNone"
+  ],
+  "26": [
+    "ptNone",
+    "ptNone"
+  ],
+  "27": [
+    "ptReference",
+    "ptNone"
+  ],
+  "32": [
+    "ptReference",
+    "ptNone"
+  ],
+  "35": [
+    "ptNone",
+    "ptNone"
+  ],
+  "36": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "39": [
+    "ptNone",
+    "ptNone"
+  ],
+  "41": [
+    "ptNone",
+    "ptNone"
+  ],
+  "42": [
+    "ptActor",
+    "ptNone"
+  ],
+  "43": [
+    "ptActor",
+    "ptNone"
+  ],
+  "44": [
+    "ptActor",
+    "ptNone"
+  ],
+  "45": [
+    "ptActor",
+    "ptNone"
+  ],
+  "46": [
+    "ptNone",
+    "ptNone"
+  ],
+  "47": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "48": [
+    "ptNone",
+    "ptNone"
+  ],
+  "49": [
+    "ptNone",
+    "ptNone"
+  ],
+  "50": [
+    "ptNone",
+    "ptNone"
+  ],
+  "56": [
+    "ptQuest",
+    "ptNone"
+  ],
+  "58": [
+    "ptQuest",
+    "ptNone"
+  ],
+  "59": [
+    "ptQuest",
+    "ptQuestStage"
+  ],
+  "60": [
+    "ptFaction",
+    "ptActor"
+  ],
+  "61": [
+    "ptNone",
+    "ptNone"
+  ],
+  "62": [
+    "ptNone",
+    "ptNone"
+  ],
+  "63": [
+    "ptNone",
+    "ptNone"
+  ],
+  "64": [
+    "ptNone",
+    "ptNone"
+  ],
+  "65": [
+    "ptNone",
+    "ptNone"
+  ],
+  "66": [
+    "ptActor",
+    "ptNone"
+  ],
+  "67": [
+    "ptCell",
+    "ptNone"
+  ],
+  "68": [
+    "ptClass",
+    "ptNone"
+  ],
+  "69": [
+    "ptRace",
+    "ptNone"
+  ],
+  "70": [
+    "ptSex",
+    "ptNone"
+  ],
+  "71": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "72": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "73": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "74": [
+    "ptGlobal",
+    "ptNone"
+  ],
+  "75": [
+    "ptNone",
+    "ptNone"
+  ],
+  "77": [
+    "ptNone",
+    "ptNone"
+  ],
+  "79": [
+    "ptReference",
+    "ptNone"
+  ],
+  "80": [
+    "ptNone",
+    "ptNone"
+  ],
+  "81": [
+    "ptNone",
+    "ptNone"
+  ],
+  "84": [
+    "ptActorBase",
+    "ptNone"
+  ],
+  "91": [
+    "ptNone",
+    "ptNone"
+  ],
+  "98": [
+    "ptInteger",
+    "ptInteger"
+  ],
+  "99": [
+    "ptReference",
+    "ptNone"
+  ],
+  "101": [
+    "ptNone",
+    "ptNone"
+  ],
+  "102": [
+    "ptNone",
+    "ptNone"
+  ],
+  "103": [
+    "ptNone",
+    "ptNone"
+  ],
+  "106": [
+    "ptNone",
+    "ptNone"
+  ],
+  "107": [
+    "ptNone",
+    "ptNone"
+  ],
+  "108": [
+    "ptNone",
+    "ptNone"
+  ],
+  "109": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "110": [
+    "ptNone",
+    "ptNone"
+  ],
+  "111": [
+    "ptNone",
+    "ptNone"
+  ],
+  "112": [
+    "ptNone",
+    "ptNone"
+  ],
+  "116": [
+    "ptNone",
+    "ptNone"
+  ],
+  "117": [
+    "ptRegion",
+    "ptNone"
+  ],
+  "118": [
+    "ptNone",
+    "ptNone"
+  ],
+  "122": [
+    "ptActor",
+    "ptCrimeType"
+  ],
+  "123": [
+    "ptNone",
+    "ptNone"
+  ],
+  "125": [
+    "ptNone",
+    "ptNone"
+  ],
+  "127": [
+    "ptNone",
+    "ptNone"
+  ],
+  "128": [
+    "ptNone",
+    "ptNone"
+  ],
+  "129": [
+    "ptNone",
+    "ptNone"
+  ],
+  "130": [
+    "ptNone",
+    "ptNone"
+  ],
+  "131": [
+    "ptScene",
+    "ptInteger"
+  ],
+  "132": [
+    "ptReference",
+    "ptNone"
+  ],
+  "133": [
+    "ptNone",
+    "ptNone"
+  ],
+  "134": [
+    "ptNone",
+    "ptNone"
+  ],
+  "135": [
+    "ptNone",
+    "ptNone"
+  ],
+  "136": [
+    "ptReference",
+    "ptNone"
+  ],
+  "141": [
+    "ptNone",
+    "ptNone"
+  ],
+  "142": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "143": [
+    "ptNone",
+    "ptNone"
+  ],
+  "144": [
+    "ptNone",
+    "ptNone"
+  ],
+  "145": [
+    "ptNone",
+    "ptNone"
+  ],
+  "146": [
+    "ptNone",
+    "ptNone"
+  ],
+  "147": [
+    "ptNone",
+    "ptNone"
+  ],
+  "148": [
+    "ptNone",
+    "ptNone"
+  ],
+  "149": [
+    "ptWeather",
+    "ptNone"
+  ],
+  "150": [
+    "ptNone",
+    "ptNone"
+  ],
+  "152": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "153": [
+    "ptNone",
+    "ptNone"
+  ],
+  "154": [
+    "ptNone",
+    "ptNone"
+  ],
+  "157": [
+    "ptNone",
+    "ptNone"
+  ],
+  "159": [
+    "ptNone",
+    "ptNone"
+  ],
+  "161": [
+    "ptPackage",
+    "ptNone"
+  ],
+  "162": [
+    "ptReference",
+    "ptNone"
+  ],
+  "163": [
+    "ptFurniture",
+    "ptNone"
+  ],
+  "170": [
+    "ptNone",
+    "ptNone"
+  ],
+  "172": [
+    "ptActor",
+    "ptNone"
+  ],
+  "175": [
+    "ptNone",
+    "ptNone"
+  ],
+  "176": [
+    "ptNone",
+    "ptNone"
+  ],
+  "180": [
+    "ptReference",
+    "ptKeyword"
+  ],
+  "181": [
+    "ptAlias",
+    "ptKeyword"
+  ],
+  "182": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "185": [
+    "ptNone",
+    "ptNone"
+  ],
+  "190": [
+    "ptNone",
+    "ptNone"
+  ],
+  "192": [
+    "ptNone",
+    "ptNone"
+  ],
+  "193": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "195": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "197": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "199": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "203": [
+    "ptNone",
+    "ptNone"
+  ],
+  "214": [
+    "ptBaseEffect",
+    "ptNone"
+  ],
+  "215": [
+    "ptNone",
+    "ptNone"
+  ],
+  "223": [
+    "ptEffectItem",
+    "ptNone"
+  ],
+  "224": [
+    "ptNone",
+    "ptNone"
+  ],
+  "225": [
+    "ptNone",
+    "ptNone"
+  ],
+  "226": [
+    "ptNone",
+    "ptNone"
+  ],
+  "227": [
+    "ptNone",
+    "ptNone"
+  ],
+  "228": [
+    "ptClass",
+    "ptNone"
+  ],
+  "229": [
+    "ptNone",
+    "ptNone"
+  ],
+  "230": [
+    "ptCell",
+    "ptReference"
+  ],
+  "231": [
+    "ptNone",
+    "ptNone"
+  ],
+  "235": [
+    "ptNone",
+    "ptNone"
+  ],
+  "237": [
+    "ptNone",
+    "ptNone"
+  ],
+  "242": [
+    "ptNone",
+    "ptNone"
+  ],
+  "244": [
+    "ptNone",
+    "ptNone"
+  ],
+  "246": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "247": [
+    "ptFormType",
+    "ptNone"
+  ],
+  "248": [
+    "ptScene",
+    "ptNone"
+  ],
+  "249": [
+    "ptNone",
+    "ptNone"
+  ],
+  "250": [
+    "ptLocation",
+    "ptNone"
+  ],
+  "254": [
+    "ptNone",
+    "ptNone"
+  ],
+  "255": [
+    "ptNone",
+    "ptNone"
+  ],
+  "258": [
+    "ptActor",
+    "ptAssociationType"
+  ],
+  "259": [
+    "ptActor",
+    "ptNone"
+  ],
+  "261": [
+    "ptActor",
+    "ptNone"
+  ],
+  "262": [
+    "ptFormList",
+    "ptNone"
+  ],
+  "263": [
+    "ptNone",
+    "ptNone"
+  ],
+  "264": [
+    "ptEffectItem",
+    "ptNone"
+  ],
+  "265": [
+    "ptNone",
+    "ptNone"
+  ],
+  "266": [
+    "ptNone",
+    "ptNone"
+  ],
+  "267": [
+    "ptNone",
+    "ptNone"
+  ],
+  "274": [
+    "ptNone",
+    "ptNone"
+  ],
+  "277": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "278": [
+    "ptOwner",
+    "ptNone"
+  ],
+  "280": [
+    "ptCell",
+    "ptOwner"
+  ],
+  "282": [
+    "ptNone",
+    "ptNone"
+  ],
+  "285": [
+    "ptNone",
+    "ptNone"
+  ],
+  "286": [
+    "ptNone",
+    "ptNone"
+  ],
+  "287": [
+    "ptNone",
+    "ptNone"
+  ],
+  "288": [
+    "ptNone",
+    "ptNone"
+  ],
+  "289": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "300": [
+    "ptNone",
+    "ptNone"
+  ],
+  "304": [
+    "ptNone",
+    "ptNone"
+  ],
+  "305": [
+    "ptNone",
+    "ptNone"
+  ],
+  "306": [
+    "ptNone",
+    "ptNone"
+  ],
+  "309": [
+    "ptNone",
+    "ptNone"
+  ],
+  "310": [
+    "ptWorldSpace",
+    "ptNone"
+  ],
+  "312": [
+    "ptMiscStat",
+    "ptNone"
+  ],
+  "313": [
+    "ptNone",
+    "ptNone"
+  ],
+  "314": [
+    "ptNone",
+    "ptNone"
+  ],
+  "315": [
+    "ptNone",
+    "ptNone"
+  ],
+  "318": [
+    "ptNone",
+    "ptNone"
+  ],
+  "320": [
+    "ptNone",
+    "ptNone"
+  ],
+  "323": [
+    "ptNone",
+    "ptNone"
+  ],
+  "325": [
+    "ptPackdata",
+    "ptNone"
+  ],
+  "327": [
+    "ptNone",
+    "ptNone"
+  ],
+  "329": [
+    "ptNone",
+    "ptNone"
+  ],
+  "332": [
+    "ptNone",
+    "ptNone"
+  ],
+  "338": [
+    "ptNone",
+    "ptNone"
+  ],
+  "339": [
+    "ptNone",
+    "ptNone"
+  ],
+  "353": [
+    "ptNone",
+    "ptNone"
+  ],
+  "354": [
+    "ptNone",
+    "ptNone"
+  ],
+  "358": [
+    "ptNone",
+    "ptNone"
+  ],
+  "359": [
+    "ptLocation",
+    "ptNone"
+  ],
+  "360": [
+    "ptAlias",
+    "ptNone"
+  ],
+  "361": [
+    "ptNone",
+    "ptNone"
+  ],
+  "362": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "365": [
+    "ptNone",
+    "ptNone"
+  ],
+  "366": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "367": [
+    "ptNone",
+    "ptNone"
+  ],
+  "368": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "370": [
+    "ptActor",
+    "ptNone"
+  ],
+  "372": [
+    "ptFormList",
+    "ptNone"
+  ],
+  "373": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "375": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "376": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "378": [
+    "ptActor",
+    "ptNone"
+  ],
+  "380": [
+    "ptNone",
+    "ptNone"
+  ],
+  "381": [
+    "ptNone",
+    "ptNone"
+  ],
+  "390": [
+    "ptNone",
+    "ptNone"
+  ],
+  "391": [
+    "ptNone",
+    "ptNone"
+  ],
+  "396": [
+    "ptNone",
+    "ptNone"
+  ],
+  "397": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "398": [
+    "ptFormList",
+    "ptNone"
+  ],
+  "402": [
+    "ptNone",
+    "ptNone"
+  ],
+  "403": [
+    "ptActor",
+    "ptNone"
+  ],
+  "407": [
+    "ptInteger",
+    "ptInteger"
+  ],
+  "408": [
+    "ptActor",
+    "ptNone"
+  ],
+  "409": [
+    "ptFormList",
+    "ptNone"
+  ],
+  "410": [
+    "ptFaction",
+    "ptFaction"
+  ],
+  "414": [
+    "ptReference",
+    "ptNone"
+  ],
+  "415": [
+    "ptNone",
+    "ptNone"
+  ],
+  "416": [
+    "ptNone",
+    "ptNone"
+  ],
+  "426": [
+    "ptVoiceType",
+    "ptNone"
+  ],
+  "427": [
+    "ptNone",
+    "ptNone"
+  ],
+  "429": [
+    "ptNone",
+    "ptNone"
+  ],
+  "430": [
+    "ptNone",
+    "ptNone"
+  ],
+  "432": [
+    "ptFormType",
+    "ptNone"
+  ],
+  "434": [
+    "ptNone",
+    "ptNone"
+  ],
+  "435": [
+    "ptNone",
+    "ptNone"
+  ],
+  "437": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "438": [
+    "ptReference",
+    "ptNone"
+  ],
+  "439": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "444": [
+    "ptFormList",
+    "ptNone"
+  ],
+  "445": [
+    "ptEncounterZone",
+    "ptNone"
+  ],
+  "446": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "447": [
+    "ptString",
+    "ptNone"
+  ],
+  "448": [
+    "ptPerk",
+    "ptNone"
+  ],
+  "449": [
+    "ptActor",
+    "ptNone"
+  ],
+  "450": [
+    "ptIdleForm",
+    "ptNone"
+  ],
+  "453": [
+    "ptNone",
+    "ptNone"
+  ],
+  "454": [
+    "ptNone",
+    "ptNone"
+  ],
+  "458": [
+    "ptNone",
+    "ptNone"
+  ],
+  "459": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "463": [
+    "ptReference",
+    "ptNone"
+  ],
+  "465": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "470": [
+    "ptNone",
+    "ptNone"
+  ],
+  "473": [
+    "ptAlignment",
+    "ptNone"
+  ],
+  "476": [
+    "ptNone",
+    "ptNone"
+  ],
+  "477": [
+    "ptActor",
+    "ptNone"
+  ],
+  "479": [
+    "ptEquipType",
+    "ptNone"
+  ],
+  "483": [
+    "ptNone",
+    "ptNone"
+  ],
+  "485": [
+    "ptNone",
+    "ptNone"
+  ],
+  "487": [
+    "ptNone",
+    "ptNone"
+  ],
+  "488": [
+    "ptNone",
+    "ptNone"
+  ],
+  "491": [
+    "ptNone",
+    "ptNone"
+  ],
+  "493": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "494": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "495": [
+    "ptNone",
+    "ptNone"
+  ],
+  "497": [
+    "ptFaction",
+    "ptNone"
+  ],
+  "499": [
+    "ptNone",
+    "ptNone"
+  ],
+  "500": [
+    "ptNone",
+    "ptNone"
+  ],
+  "501": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "503": [
+    "ptNone",
+    "ptNone"
+  ],
+  "506": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "507": [
+    "ptPerk",
+    "ptNone"
+  ],
+  "508": [
+    "ptNone",
+    "ptNone"
+  ],
+  "510": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "511": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "512": [
+    "ptReference",
+    "ptNone"
+  ],
+  "513": [
+    "ptActor",
+    "ptNone"
+  ],
+  "515": [
+    "ptReference",
+    "ptNone"
+  ],
+  "516": [
+    "ptReference",
+    "ptNone"
+  ],
+  "517": [
+    "ptReference",
+    "ptNone"
+  ],
+  "518": [
+    "ptReference",
+    "ptNone"
+  ],
+  "519": [
+    "ptNone",
+    "ptNone"
+  ],
+  "520": [
+    "ptNone",
+    "ptNone"
+  ],
+  "521": [
+    "ptNone",
+    "ptNone"
+  ],
+  "522": [
+    "ptReference",
+    "ptNone"
+  ],
+  "523": [
+    "ptReference",
+    "ptNone"
+  ],
+  "524": [
+    "ptReference",
+    "ptNone"
+  ],
+  "525": [
+    "ptReference",
+    "ptNone"
+  ],
+  "528": [
+    "ptCriticalStage",
+    "ptNone"
+  ],
+  "530": [
+    "ptNone",
+    "ptNone"
+  ],
+  "533": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "534": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "535": [
+    "ptFactionNull",
+    "ptNone"
+  ],
+  "536": [
+    "ptNone",
+    "ptNone"
+  ],
+  "543": [
+    "ptQuest",
+    "ptNone"
+  ],
+  "544": [
+    "ptNone",
+    "ptNone"
+  ],
+  "547": [
+    "ptNone",
+    "ptNone"
+  ],
+  "550": [
+    "ptScene",
+    "ptInteger"
+  ],
+  "552": [
+    "ptEffectItem",
+    "ptNone"
+  ],
+  "554": [
+    "ptNone",
+    "ptNone"
+  ],
+  "555": [
+    "ptNone",
+    "ptNone"
+  ],
+  "560": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "561": [
+    "ptLocationRefType",
+    "ptNone"
+  ],
+  "562": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "563": [
+    "ptLocationRefType",
+    "ptNone"
+  ],
+  "565": [
+    "ptLocation",
+    "ptNone"
+  ],
+  "566": [
+    "ptAlias",
+    "ptNone"
+  ],
+  "567": [
+    "ptAlias",
+    "ptNone"
+  ],
+  "568": [
+    "ptNone",
+    "ptNone"
+  ],
+  "569": [
+    "ptNone",
+    "ptNone"
+  ],
+  "570": [
+    "ptCastingSource",
+    "ptNone"
+  ],
+  "571": [
+    "ptCastingSource",
+    "ptNone"
+  ],
+  "572": [
+    "ptCastingSource",
+    "ptNone"
+  ],
+  "574": [
+    "ptNone",
+    "ptNone"
+  ],
+  "576": [
+    "ptEvent",
+    "ptEventData"
+  ],
+  "577": [
+    "ptReference",
+    "ptReference"
+  ],
+  "578": [
+    "ptNone",
+    "ptNone"
+  ],
+  "580": [
+    "ptNone",
+    "ptNone"
+  ],
+  "584": [
+    "ptReference",
+    "ptAxis"
+  ],
+  "589": [
+    "ptNone",
+    "ptNone"
+  ],
+  "590": [
+    "ptNone",
+    "ptNone"
+  ],
+  "591": [
+    "ptLocation",
+    "ptLocationRefType"
+  ],
+  "592": [
+    "ptLocation",
+    "ptLocationRefType"
+  ],
+  "594": [
+    "ptNone",
+    "ptNone"
+  ],
+  "595": [
+    "ptEffectItem",
+    "ptCastingSource"
+  ],
+  "596": [
+    "ptCastingSource",
+    "ptKeyword"
+  ],
+  "597": [
+    "ptCastingSource",
+    "ptNone"
+  ],
+  "598": [
+    "ptAlias",
+    "ptNone"
+  ],
+  "600": [
+    "ptAlias",
+    "ptLocationRefType"
+  ],
+  "601": [
+    "ptAlias",
+    "ptLocationRefType"
+  ],
+  "602": [
+    "ptWardState",
+    "ptNone"
+  ],
+  "603": [
+    "ptReference",
+    "ptKeyword"
+  ],
+  "604": [
+    "ptAlias",
+    "ptKeyword"
+  ],
+  "605": [
+    "ptAlias",
+    "ptLocation"
+  ],
+  "606": [
+    "ptLocation",
+    "ptKeyword"
+  ],
+  "608": [
+    "ptAlias",
+    "ptKeyword"
+  ],
+  "610": [
+    "ptAlias",
+    "ptKeyword"
+  ],
+  "611": [
+    "ptPackdata",
+    "ptNone"
+  ],
+  "612": [
+    "ptPackdata",
+    "ptNone"
+  ],
+  "613": [
+    "ptNone",
+    "ptNone"
+  ],
+  "614": [
+    "ptNone",
+    "ptNone"
+  ],
+  "615": [
+    "ptNone",
+    "ptNone"
+  ],
+  "616": [
+    "ptNone",
+    "ptNone"
+  ],
+  "617": [
+    "ptAssociationType",
+    "ptNone"
+  ],
+  "618": [
+    "ptNone",
+    "ptNone"
+  ],
+  "619": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "620": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "621": [
+    "ptNone",
+    "ptNone"
+  ],
+  "622": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "623": [
+    "ptNone",
+    "ptNone"
+  ],
+  "624": [
+    "ptReference",
+    "ptNone"
+  ],
+  "625": [
+    "ptLocation",
+    "ptNone"
+  ],
+  "626": [
+    "ptAlias",
+    "ptNone"
+  ],
+  "627": [
+    "ptNone",
+    "ptNone"
+  ],
+  "629": [
+    "ptQuest",
+    "ptString"
+  ],
+  "630": [
+    "ptNone",
+    "ptNone"
+  ],
+  "631": [
+    "ptNone",
+    "ptNone"
+  ],
+  "632": [
+    "ptNone",
+    "ptNone"
+  ],
+  "633": [
+    "ptNone",
+    "ptNone"
+  ],
+  "635": [
+    "ptNone",
+    "ptNone"
+  ],
+  "636": [
+    "ptNone",
+    "ptNone"
+  ],
+  "637": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "638": [
+    "ptNone",
+    "ptNone"
+  ],
+  "639": [
+    "ptReference",
+    "ptFloat"
+  ],
+  "640": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "641": [
+    "ptNone",
+    "ptNone"
+  ],
+  "642": [
+    "ptNone",
+    "ptNone"
+  ],
+  "644": [
+    "ptNone",
+    "ptNone"
+  ],
+  "645": [
+    "ptNone",
+    "ptNone"
+  ],
+  "646": [
+    "ptNone",
+    "ptNone"
+  ],
+  "647": [
+    "ptNone",
+    "ptNone"
+  ],
+  "650": [
+    "ptReference",
+    "ptKeyword"
+  ],
+  "651": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "652": [
+    "ptReference",
+    "ptNone"
+  ],
+  "654": [
+    "ptNone",
+    "ptNone"
+  ],
+  "655": [
+    "ptNone",
+    "ptNone"
+  ],
+  "656": [
+    "ptNone",
+    "ptNone"
+  ],
+  "657": [
+    "ptNone",
+    "ptNone"
+  ],
+  "659": [
+    "ptString",
+    "ptNone"
+  ],
+  "660": [
+    "ptString",
+    "ptString"
+  ],
+  "661": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "664": [
+    "ptQuest",
+    "ptNone"
+  ],
+  "672": [
+    "ptNone",
+    "ptNone"
+  ],
+  "673": [
+    "ptNone",
+    "ptNone"
+  ],
+  "674": [
+    "ptNone",
+    "ptNone"
+  ],
+  "675": [
+    "ptString",
+    "ptNone"
+  ],
+  "678": [
+    "ptActor",
+    "ptNone"
+  ],
+  "680": [
+    "ptNone",
+    "ptNone"
+  ],
+  "682": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "683": [
+    "ptNone",
+    "ptNone"
+  ],
+  "684": [
+    "ptAxis",
+    "ptNone"
+  ],
+  "691": [
+    "ptBaseObject",
+    "ptNone"
+  ],
+  "693": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "694": [
+    "ptNone",
+    "ptNone"
+  ],
+  "696": [
+    "ptActorValue",
+    "ptNone"
+  ],
+  "697": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "698": [
+    "ptNone",
+    "ptNone"
+  ],
+  "699": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "700": [
+    "ptNone",
+    "ptNone"
+  ],
+  "701": [
+    "ptNone",
+    "ptNone"
+  ],
+  "702": [
+    "ptNone",
+    "ptNone"
+  ],
+  "703": [
+    "ptNone",
+    "ptNone"
+  ],
+  "704": [
+    "ptNone",
+    "ptNone"
+  ],
+  "705": [
+    "ptActor",
+    "ptNone"
+  ],
+  "706": [
+    "ptCastingSource",
+    "ptNone"
+  ],
+  "707": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "709": [
+    "ptNone",
+    "ptNone"
+  ],
+  "710": [
+    "ptNone",
+    "ptNone"
+  ],
+  "711": [
+    "ptNone",
+    "ptNone"
+  ],
+  "713": [
+    "ptPerk",
+    "ptNone"
+  ],
+  "714": [
+    "ptNone",
+    "ptNone"
+  ],
+  "715": [
+    "ptNone",
+    "ptNone"
+  ],
+  "716": [
+    "ptNone",
+    "ptNone"
+  ],
+  "718": [
+    "ptNone",
+    "ptNone"
+  ],
+  "719": [
+    "ptActor",
+    "ptNone"
+  ],
+  "720": [
+    "ptReference",
+    "ptNone"
+  ],
+  "721": [
+    "ptNone",
+    "ptNone"
+  ],
+  "722": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "723": [
+    "ptNone",
+    "ptNone"
+  ],
+  "724": [
+    "ptNone",
+    "ptNone"
+  ],
+  "725": [
+    "ptNone",
+    "ptNone"
+  ],
+  "726": [
+    "ptNone",
+    "ptNone"
+  ],
+  "728": [
+    "ptNone",
+    "ptNone"
+  ],
+  "729": [
+    "ptNone",
+    "ptNone"
+  ],
+  "734": [
+    "ptNone",
+    "ptNone"
+  ],
+  "735": [
+    "ptNone",
+    "ptNone"
+  ],
+  "736": [
+    "ptDamageType",
+    "ptNone"
+  ],
+  "738": [
+    "ptNone",
+    "ptNone"
+  ],
+  "739": [
+    "ptNone",
+    "ptNone"
+  ],
+  "741": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "742": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "743": [
+    "ptNone",
+    "ptNone"
+  ],
+  "744": [
+    "ptInteger",
+    "ptInteger"
+  ],
+  "745": [
+    "ptNone",
+    "ptNone"
+  ],
+  "746": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "747": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "748": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "749": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "750": [
+    "ptNone",
+    "ptNone"
+  ],
+  "751": [
+    "ptNone",
+    "ptNone"
+  ],
+  "753": [
+    "ptActor",
+    "ptNone"
+  ],
+  "754": [
+    "ptActor",
+    "ptNone"
+  ],
+  "756": [
+    "ptNone",
+    "ptNone"
+  ],
+  "757": [
+    "ptNone",
+    "ptNone"
+  ],
+  "758": [
+    "ptNone",
+    "ptNone"
+  ],
+  "759": [
+    "ptNone",
+    "ptNone"
+  ],
+  "760": [
+    "ptNone",
+    "ptNone"
+  ],
+  "761": [
+    "ptNone",
+    "ptNone"
+  ],
+  "762": [
+    "ptNone",
+    "ptNone"
+  ],
+  "763": [
+    "ptNone",
+    "ptNone"
+  ],
+  "764": [
+    "ptNone",
+    "ptNone"
+  ],
+  "765": [
+    "ptNone",
+    "ptNone"
+  ],
+  "766": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "767": [
+    "ptNone",
+    "ptNone"
+  ],
+  "769": [
+    "ptNone",
+    "ptNone"
+  ],
+  "770": [
+    "ptNone",
+    "ptNone"
+  ],
+  "771": [
+    "ptNone",
+    "ptNone"
+  ],
+  "772": [
+    "ptReference",
+    "ptNone"
+  ],
+  "773": [
+    "ptReference",
+    "ptNone"
+  ],
+  "774": [
+    "ptNone",
+    "ptNone"
+  ],
+  "775": [
+    "ptNone",
+    "ptNone"
+  ],
+  "776": [
+    "ptInteger",
+    "ptNone"
+  ],
+  "777": [
+    "ptNone",
+    "ptNone"
+  ],
+  "778": [
+    "ptNone",
+    "ptNone"
+  ],
+  "779": [
+    "ptNone",
+    "ptNone"
+  ],
+  "780": [
+    "ptNone",
+    "ptNone"
+  ],
+  "781": [
+    "ptNone",
+    "ptNone"
+  ],
+  "782": [
+    "ptNone",
+    "ptNone"
+  ],
+  "783": [
+    "ptKeyword",
+    "ptNone"
+  ],
+  "784": [
+    "ptNone",
+    "ptNone"
+  ],
+  "785": [
+    "ptNone",
+    "ptNone"
+  ],
+  "786": [
+    "ptNone",
+    "ptNone"
+  ],
+  "787": [
+    "ptNone",
+    "ptNone"
+  ],
+  "788": [
+    "ptNone",
+    "ptNone"
+  ],
+  "789": [
+    "ptNone",
+    "ptNone"
+  ],
+  "790": [
+    "ptNone",
+    "ptNone"
+  ],
+  "791": [
+    "ptNone",
+    "ptNone"
+  ],
+  "792": [
+    "ptNone",
+    "ptNone"
+  ],
+  "793": [
+    "ptNone",
+    "ptNone"
+  ],
+  "794": [
+    "ptNone",
+    "ptNone"
+  ],
+  "795": [
+    "ptNone",
+    "ptNone"
+  ],
+  "796": [
+    "ptNone",
+    "ptNone"
+  ],
+  "797": [
+    "ptNone",
+    "ptNone"
+  ],
+  "798": [
+    "ptNone",
+    "ptNone"
+  ],
+  "799": [
+    "ptNone",
+    "ptNone"
+  ],
+  "800": [
+    "ptNone",
+    "ptNone"
+  ],
+  "801": [
+    "ptNone",
+    "ptNone"
+  ],
+  "802": [
+    "ptReference",
+    "ptNone"
+  ],
+  "803": [
+    "ptNone",
+    "ptNone"
+  ],
+  "804": [
+    "ptReference",
+    "ptNone"
+  ],
+  "805": [
+    "ptNone",
+    "ptNone"
+  ],
+  "806": [
+    "ptReference",
+    "ptNone"
+  ],
+  "807": [
+    "ptReference",
+    "ptNone"
+  ],
+  "808": [
+    "ptReference",
+    "ptNone"
+  ],
+  "809": [
+    "ptReference",
+    "ptNone"
+  ],
+  "810": [
+    "ptReference",
+    "ptNone"
+  ],
+  "811": [
+    "ptFloat",
+    "ptNone"
+  ],
+  "812": [
+    "ptNone",
+    "ptNone"
+  ],
+  "813": [
+    "ptNone",
+    "ptNone"
+  ],
+  "814": [
+    "ptNone",
+    "ptNone"
+  ],
+  "817": [
+    "ptNone",
+    "ptNone"
+  ]
+}
